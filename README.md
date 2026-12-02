@@ -32,10 +32,11 @@ To create a 3D model from given orthographic projection.
 11. Use the Extrude Cut option to make all three holes through the bracket.
 12. Click Finish Sketch.
  13.Move to new and click drawing and make drawing sketches.
-    <img width="274" height="161" alt="image" src="https://github.com/user-attachments/assets/24a010fe-2dca-4853-b1e2-e311cf643468" />
-<img width="282" height="158" alt="image" src="https://github.com/user-attachments/assets/561b88bc-1b9c-4e31-9c3c-7f5290972acf" />
+  <img width="274" height="161" alt="image" src="https://github.com/user-attachments/assets/24a010fe-2dca-4853-b1e2-e311cf643468" />
+  <img width="282" height="158" alt="image" src="https://github.com/user-attachments/assets/561b88bc-1b9c-4e31-9c3c-7f5290972acf" />
 
 INPUT:
+
 <img width="940" height="620" alt="image" src="https://github.com/user-attachments/assets/f70888b4-e616-4d05-891e-83282178d471" />
 
 
